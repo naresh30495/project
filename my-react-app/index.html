@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Feedback & Evaluation System</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: 60px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1, h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    .links {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    a {
+      color: #3498db;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HOME PAGE -->
+  <div class="container">
+    <h1>Student Feedback & Evaluation System</h1>
+    <p style="text-align:center;">
+      Collect and analyze student feedback effectively.
+    </p>
+
+    <div class="links">
+      <a href="#login">Login</a> |
+      <a href="#register">Register</a>
+    </div>
+  </div>
+
+  <!-- LOGIN PAGE -->
+  <div class="container" id="login">
+    <h2>Login</h2>
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <select>
+      <option>Student</option>
+      <option>Admin</option>
+    </select>
+
+    <button>Login</button>
+  </div>
+
+  <!-- REGISTER PAGE -->
+  <div class="container" id="register">
+    <h2>Register</h2>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <button>Register</button>
+  </div>
+
+  <!-- FEEDBACK FORM -->
+  <div class="container">
+    <h2>Feedback Form</h2>
+
+    <label>Course Rating</label>
+    <select>
+      <option>1 - Poor</option>
+      <option>2 - Fair</option>
+      <option>3 - Good</option>
+      <option>4 - Very Good</option>
+      <option>5 - Excellent</option>
+    </select>
+
+    <textarea placeholder="Enter your comments"></textarea>
+
+    <button>Submit Feedback</button>
+  </div>
+
+</body>
+</html>
